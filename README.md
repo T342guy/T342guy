@@ -1,6 +1,6 @@
 # Hi 👋, I'm T342
 
-### An hardcore linux user, Rust fan, Android developer! (and microslop slanderer)
+### A hardcore linux user, Rust fan, Android developer! (and microslop slanderer)
 
 - 🔭 I'm currently working on **Quitlock, Gradly, and a lot more!**
 
